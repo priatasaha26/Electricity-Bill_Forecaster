@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+units_predictions_plot.png
+bill_predictions_plot.png
+.ipynb_checkpoints/
